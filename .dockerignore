@@ -1,0 +1,11 @@
+node_modules
+.next
+.data
+.env
+.env*.local
+.git
+coverage
+*.md
+!README.md
+.local
+.tools
